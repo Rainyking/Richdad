@@ -1,0 +1,78 @@
+***  Installation Started 03/24/2011 10:04  ***
+Title: CASHFLOW® THE E-GAME Installation
+Source: I:\CASHFLOW Setup.exe
+System Restore: Enabled
+Made Dir: D:\Richdad\CASHFLOW
+File Copy: D:\Richdad\CASHFLOW\UNWISE.EXE
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\CASHFLOW® THE E-GAME
+RegDB Val: CASHFLOW® THE E-GAME
+RegDB Name: DisplayName
+RegDB Root: 2
+RegDB Key: Software\Microsoft\Windows\CurrentVersion\Uninstall\CASHFLOW® THE E-GAME
+RegDB Val: D:\Richdad\CASHFLOW\UNWISE.EXE D:\Richdad\CASHFLOW\INSTALL.LOG
+RegDB Name: UninstallString
+RegDB Root: 2
+File Copy: D:\Richdad\CASHFLOW\GA1.dat
+Made Dir: D:\Richdad\CASHFLOW\Video
+File Copy: D:\Richdad\CASHFLOW\Video\202Overview.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\2Tracks.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Auditing.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\business2.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\business3.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Charity.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Debt.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Doodads.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Downsizing.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Dreams.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Intro.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Market.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\MutualFund.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\NegativeRE.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\NetworkMarketing.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\Opportunity.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\PaperAssets.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\PartTimeBusiness.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\RatRace.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\REAssets.mpg
+File Copy: D:\Richdad\CASHFLOW\Video\RRtoFT.mpg
+File Copy: D:\Richdad\CASHFLOW\CASHFLOW.exe
+File Copy: D:\Richdad\CASHFLOW\UpdateApp.exe
+File Copy: D:\Richdad\CASHFLOW\Register With RichDad.url
+File Copy: D:\Richdad\CASHFLOW\readme.txt
+File Copy: D:\Richdad\CASHFLOW\GD.dat
+File Copy: D:\Richdad\CASHFLOW\GA.dat
+File Copy: D:\Richdad\CASHFLOW\GA2.dat
+File Copy: D:\Richdad\CASHFLOW\GA3.dat
+File Copy: D:\Richdad\CASHFLOW\RDGPrefs.ini
+File Copy: D:\Richdad\CASHFLOW\RDGSettings.ini
+File Copy: D:\Richdad\CASHFLOW\Tutorial.ini
+Made Dir: C:\Documents and Settings\Administrator\¡¸¿ªÊ¼¡¹²Ëµ¥\³ÌÐò\CASHFLOW
+Shell Link: C:\Documents and Settings\Administrator\¡¸¿ªÊ¼¡¹²Ëµ¥\³ÌÐò\CASHFLOW\CASHFLOW® THE E-GAME.lnk
+Shell Link: C:\Documents and Settings\Administrator\¡¸¿ªÊ¼¡¹²Ëµ¥\³ÌÐò\CASHFLOW\Uninstall CASHFLOW® THE E-GAME.lnk
+Shell Link: C:\Documents and Settings\Administrator\¡¸¿ªÊ¼¡¹²Ëµ¥\³ÌÐò\CASHFLOW\Register with RichDad.url
+Shell Link: E:\360data\ÖØÒªÊý¾Ý\×ÀÃæ\CASHFLOW® THE E-GAME.lnk
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: D:\Richdad\CASHFLOW
+RegDB Name: Program Location
+RegDB Root: 1
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: 1.0
+RegDB Name: Version
+RegDB Root: 1
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: ABCD
+RegDB Name: Components Installed
+RegDB Root: 1
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: ABCD
+RegDB Name: Components Installed
+RegDB Root: 2
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: D:\Richdad\CASHFLOW
+RegDB Name: Program Location
+RegDB Root: 2
+RegDB Key: Software\CASHFLOW Technologies, Inc\CASHFLOW® THE E-GAME
+RegDB Val: 1.0
+RegDB Name: Version
+RegDB Root: 2
+User Rights: Admin
